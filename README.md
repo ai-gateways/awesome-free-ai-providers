@@ -58,6 +58,7 @@ Free offers change often. This list reflects the providers' pages as of **Novemb
 | [OpenRouter](#openrouter)                                 | Free model variants                       | Not stated  | Yes               |
 | [Oracle Cloud](#oracle-cloud)                             | $300 credit for 30 days                   | Yes         | Yes               |
 | [OVHcloud AI Endpoints](#ovhcloud-ai-endpoints)           | Calls without a key at 2 RPM              | No          | Yes               |
+| [Plugsky](#plugsky)                                        | Free tier on plugsky-micro and plugsky-lite | No          | Yes               |
 | [Pollinations](#pollinations)                             | Credit earned through quests              | No          | Yes               |
 | [Public AI](#public-ai)                                   | $2 credit                                 | Not stated  | Yes               |
 | [Puter.js](#puterjs)                                      | Each user's own free allowance            | Not stated  | No                |
@@ -244,6 +245,19 @@ Calls without an API key at a low rate limit, plus some catalog models priced fr
 | OpenAI-compatible | Yes, `https://oai.endpoints.kepler.ai.cloud.ovh.net/v1` ([Responses API guide](https://docs.ovhcloud.com/en/guides/public-cloud/ai-machine-learning/ai-endpoints-responses-api#authentication--rate-limiting)).                                                                                                                                                                                                                                                       |
 | Data use          | The product page says data is never used to train models, with zero data retention.                                                                                                                                                                                                                                                                                                                                                                                   |
 | Verified          | 2026-11-03                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
+
+### Plugsky
+
+Permanent free tier with two API keys and the plugsky-micro and plugsky-lite models.
+
+| Field             | Detail |
+| ----------------- | ------ |
+| Free              | Permanent Free plan at $0 with two API keys, not a timed trial ([pricing, Free section](https://plugsky.com/pricing#:~:text=Free%20is%20a%20working%20tier,%20not%20a%20countdown%20trial)). |
+| Models            | plugsky-micro and plugsky-lite on the Free plan; per the pricing page. |
+| Limits            | Free plan: 30 RPM, 1 concurrent request, 32K input and 2K output per request; per the pricing page. |
+| Requires          | Account, no card required; per the pricing page. |
+| OpenAI-compatible | Yes, base URL `https://api.plugsky.com/v1` ([docs, getting started](https://plugsky.com/docs#:~:text=The%20Plugsky%20API%20is%20100%25%20OpenAI-compatible)). |
+| Verified          | 2026-11-30 |
 
 ### SambaNova Cloud
 
