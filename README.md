@@ -62,7 +62,9 @@ Free offers change often. This list reflects the providers' pages as of **Novemb
 | [Public AI](#public-ai)                                   | $2 credit                                 | Not stated  | Yes               |
 | [Puter.js](#puterjs)                                      | Each user's own free allowance            | Not stated  | No                |
 | [Reka](#reka)                                             | 3 hours of video on the Vision API        | Not stated  | Chat only         |
-| [Requesty](#requesty)                                     | 13 free models                            | No          | Yes               |
+| [Requesty](#requesty)                                     | 13 free models                            | No          | Yes        
+| [Seb AI](#seb-ai) | Free Seb AI models | No | Yes |
+
 | [SambaNova Cloud](#sambanova-cloud)                       | Free tier                                 | No          | Yes               |
 | [Scaleway](#scaleway)                                     | 1M tokens and 60 audio minutes            | Not stated  | Yes               |
 | [SEA-LION](#sea-lion)                                     | Free proof-of-concept API                 | Not stated  | Yes               |
@@ -83,6 +85,19 @@ Each free tier has its own limits, and most are small: Groq's free plan allows 1
 
 | Provider              | Free tokens a month  | Basis                                              |
 | --------------------- | -------------------- | -------------------------------------------------- |
+Seb AI
+
+Free access to Seb AI models through its API, with free models available at no cost.
+
+Field	Detail
+Free	Free access to Seb AI’s free models through the Seb AI API. Availability and usage limits depend on the model and platform.
+Models	Seb AI S1 and other models designated as free on the Seb AI platform.
+Limits	Limits depend on the selected model and the platform’s current free-tier policy.
+Requires	API access and an API key where required by the endpoint.
+OpenAI-compatible	Yes, https://sebaioffical.lovable.app/api/sebaiapi, supporting OpenAI-compatible chat completions.
+Data use	API prompts and outputs are not used to train Seb AI models.
+Verified	2026-11-30
+
 | SambaNova Cloud       | 30,000,000           | 200,000 TPD on each of 5 models                    |
 | Groq                  | 18,000,000           | 200,000 TPD on each of 3 chat models               |
 | Cloudflare Workers AI | About 8,600,000      | 10,000 Neurons a day, spent on Llama 3.1 8B output |
