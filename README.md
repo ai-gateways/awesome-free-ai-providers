@@ -24,6 +24,7 @@ Free offers change often. This list reflects the providers' pages as of **Novemb
 
 | Provider                                                  | Free offer                                | Card needed | OpenAI-compatible |
 | --------------------------------------------------------- | ----------------------------------------- | ----------- | ----------------- |
+| [AetherComputee](#aethercomputee)                         | 5M tokens/day, 50M tokens/month           | No          | Yes               |
 | [AI Horde](#ai-horde)                                     | Volunteer-run image and text generation   | No          | Text only         |
 | [AI21 Labs](#ai21-labs)                                   | $10 trial credit                          | No          | Not stated        |
 | [Aion Labs](#aion-labs)                                   | Free tier with a daily allowance          | No          | Yes               |
@@ -290,6 +291,20 @@ Free GLM Flash text and vision models on the international Z.AI platform.
 ## Routers and Community Networks
 
 Gateways and community networks that offer some models at no cost. The models run on upstream providers or volunteers' machines, so each one's data policy applies.
+
+### AetherComputee
+
+Free tier with daily and monthly token allowances across open and frontier chat models.
+
+| Field             | Detail                                                                                                                                                  |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Free              | 5M tokens per day and 50M tokens per month at no cost, with no credit card required ([homepage](https://aethercomputee.com)).                           |
+| Models            | `deepseek-v4.1-flash`, `glm-5.3-flash`, `mimo-2.6-flash`, `gpt-6-luna`, and `claude-fable-5.2` (20 req/day), with 200K context and 128K max output. |
+| Limits            | 5M tokens per day and 50M tokens per month (20 requests per day on `claude-fable-5.2`).                                                               |
+| Requires          | Account and API key; no credit card required.                                                                                                           |
+| OpenAI-compatible | Yes, `https://api.aethercomputee.com/v1` (also supports Anthropic `/v1/messages`).                                                                      |
+| Data use          | Not published.                                                                                                                                          |
+| Verified          | 2026-12-06                                                                                                                                              |
 
 ### AI Horde
 
