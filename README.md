@@ -55,6 +55,7 @@ Free offers change often. This list reflects the providers' pages as of **Novemb
 | [Nebius](#nebius)                                         | $25 credit                                | Yes         | Yes               |
 | [NVIDIA API Catalog](#nvidia-api-catalog)                 | Free access for prototyping               | No          | Yes               |
 | [OpenCode Console](#opencode-console)                     | Free models in the OpenCode client        | Not stated  | Paid models only  |
+| [OpenCSG](#opencsg) | CNY 30 signup voucher plus CNY 20 hackathon voucher, one-time trial credits | No | Yes |
 | [OpenRouter](#openrouter)                                 | Free model variants                       | Not stated  | Yes               |
 | [Oracle Cloud](#oracle-cloud)                             | $300 credit for 30 days                   | Yes         | Yes               |
 | [OVHcloud AI Endpoints](#ovhcloud-ai-endpoints)           | Calls without a key at 2 RPM              | No          | Yes               |
@@ -694,6 +695,22 @@ Free daily API calls to open-source models hosted by ModelScope.
 | OpenAI-compatible | Yes, `https://api-inference.modelscope.cn/v1/`.                                                                                                                                                                                                                                                               |
 | Commercial use    | The service is described as non-commercial and not suited to workloads that need high concurrency or an SLA, per the limits page.                                                                                                                                                                             |
 | Verified          | 2026-11-03                                                                                                                                                                                                                                                                                                    |
+
+### OpenCSG
+
+Signup and trial credits on a mainland China model platform. Registration plus real-name verification grants a one-time CNY 30 token voucher and one month of CSGLite (list price CNY 39), with no stated end date for that offer. Registering for the Open Gravity OPC Hackathon (2026-12-03 to 2027-01-08) grants another one-time CNY 20 token voucher after about 3 days of review. Inviting a friend grants CNY 20 per person. Token vouchers are valid for 3 months. No card required. Users report its deepseek-v4.1-flash-1017 performs notably well, try it and compare.
+
+| Field | Detail |
+| --- | --- |
+| Free | One-time signup and trial credits, not a permanent free tier. |
+| Models | Hosted models including deepseek-v4.1-flash-1017. |
+| Limits | Token vouchers expire after 3 months. |
+| Requires | Registration and real-name verification for the CNY 30 voucher. No card required. |
+| OpenAI-compatible | Yes, `https://opencsg.com/aigateway/v1`. |
+| Verified | 2026-12-11 |
+
+Official page: [OpenCSG](https://opencsg.com), [claim page](https://opencsg.com/academy/hackathon/b71a9b25-cd68-4632-bc0b-22833e18517a?invite=v84b8CJE4j2TOlDCwRnC4Q), API docs https://opencsg.com/docs/en/inferencefinetune/model_api_quickstart
+
 
 ### SenseNova
 
