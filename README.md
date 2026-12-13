@@ -55,7 +55,7 @@ Free offers change often. This list reflects the providers' pages as of **Novemb
 | [Nebius](#nebius)                                         | $25 credit                                | Yes         | Yes               |
 | [NVIDIA API Catalog](#nvidia-api-catalog)                 | Free access for prototyping               | No          | Yes               |
 | [Nous Portal](#nous-portal) | $0 free plan, free models only | Not stated | Yes |
-| [OpenCode Console](#opencode-console) | Free models | No | Yes |
+| [OpenCode Console](#opencode-console) | Free models in the OpenCode client | Not stated | Paid models only |
 | [OpenRouter](#openrouter)                                 | Free model variants                       | Not stated  | Yes               |
 | [Oracle Cloud](#oracle-cloud)                             | $300 credit for 30 days                   | Yes         | Yes               |
 | [OVHcloud AI Endpoints](#ovhcloud-ai-endpoints)           | Calls without a key at 2 RPM              | No          | Yes               |
