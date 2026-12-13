@@ -54,7 +54,8 @@ Free offers change often. This list reflects the providers' pages as of **Novemb
 | [ModelScope](#modelscope)                                 | 2,000 calls a day                         | Not stated  | Yes               |
 | [Nebius](#nebius)                                         | $25 credit                                | Yes         | Yes               |
 | [NVIDIA API Catalog](#nvidia-api-catalog)                 | Free access for prototyping               | No          | Yes               |
-| [OpenCode Console](#opencode-console)                     | Free models in the OpenCode client        | Not stated  | Paid models only  |
+| [Nous Portal](#nous-portal) | $0 free plan, free models only | Not stated | Yes |
+| [OpenCode Console](#opencode-console) | Free models in the OpenCode client | Not stated | Paid models only |
 | [OpenRouter](#openrouter)                                 | Free model variants                       | Not stated  | Yes               |
 | [Oracle Cloud](#oracle-cloud)                             | $300 credit for 30 days                   | Yes         | Yes               |
 | [OVHcloud AI Endpoints](#ovhcloud-ai-endpoints)           | Calls without a key at 2 RPM              | No          | Yes               |
@@ -347,6 +348,20 @@ Free models on the Kilo Gateway, usable without an account.
 | OpenAI-compatible | Yes, `https://ai-gateway.kilo.ai/api/v1` ([gateway](https://kilo.ai/docs/gateway#key-features)).                                                                                                                            |
 | Data use          | Free models may route to providers that log prompts and use them to improve their services, so Kilo warns against sending personal or confidential data (models and providers page).                                        |
 | Verified          | 2026-11-03                                                                                                                                                                                                                  |
+
+### Nous Portal
+
+Nous Research's subscription and model API for Hermes Agent and other tools, with 300+ models behind one API key ([Nous Portal](https://portal.nousresearch.com/)).
+
+| Field | Detail |
+| --- | --- |
+| Free | $0 free plan with free models only and $0 in monthly credits ([pricing](https://portal.nousresearch.com/)). Paid plans start at $20 per month. |
+| Models | 300+ models from multiple providers, including free models on the free plan. |
+| Limits | Standard rate limits on the free plan; numeric limits not stated on the pricing page. |
+| Requires | Nous Portal account. Card requirement for the free plan not stated. |
+| OpenAI-compatible | Yes, `https://inference-api.nousresearch.com/v1`. |
+| Data use | Privacy policy covers account, billing, usage, and prompt data sent to model providers ([privacy](https://portal.nousresearch.com/privacy)). |
+| Verified | 2026-12-12 |
 
 ### OpenCode Console
 
