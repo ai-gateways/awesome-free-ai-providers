@@ -70,7 +70,7 @@ Free offers change often. This list reflects the providers' pages as of **Novemb
 | [SiliconFlow](#siliconflow)                               | $1 credit                                 | Not stated  | Yes               |
 | [SiliconFlow China](#siliconflow-china)                   | Free models and a 16 CNY voucher          | Not stated  | Yes               |
 | [Speechmatics](#speechmatics)                             | $100 credit for 12 months                 | No          | Not stated        |
-| [Synap402](#synap402)                                     | 50,000 tokens a day (100,000 first week)  | No          | Yes               |
+| [Synap402](#synap402)                                     | 30,000 tokens a day (100,000 on day one)  | No          | Yes               |
 | [Tencent TokenHub](#tencent-tokenhub)                     | 1M tokens per model for 1 year            | Not stated  | Yes               |
 | [Upstage](#upstage)                                       | $10 credit                                | Not stated  | Yes               |
 | [Volcengine Ark](#volcengine-ark)                         | Free trial quota per model                | Not stated  | Yes               |
@@ -87,8 +87,8 @@ Each free tier has its own limits, and most are small: Groq's free plan allows 1
 | SambaNova Cloud       | 30,000,000           | 200,000 TPD on each of 5 models                    |
 | Groq                  | 18,000,000           | 200,000 TPD on each of 3 chat models               |
 | Cloudflare Workers AI | About 8,600,000      | 10,000 Neurons a day, spent on Llama 3.1 8B output |
-| Synap402              | 1,500,000            | 50,000 tokens a day after the first 7 days         |
 | Gonka Broker          | At least 1,000,000   | Monthly grant                                      |
+| Synap402              | 970,000              | 100,000 on day one, then 30,000 tokens a day       |
 | Aion Labs             | 600,000              | 20,000 tokens a day                                |
 | IBM watsonx.ai        | 300,000              | Monthly Lite allowance                             |
 | **Total**             | **About 60,000,000** |                                                    |
@@ -281,13 +281,13 @@ Free daily allowance for the Qwen3 Coder 30B model on an OpenAI-compatible API.
 
 | Field             | Detail                                                                                                                                                                                                                                                                                                                                                        |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Free              | 100,000 tokens and 50 requests a day for the first 7 days, then 50,000 tokens and 10 requests a day, with no card required ([free tier page](https://synap402.com/free.html#:~:text=From%20day%208)).                                                                                                                                                         |
+| Free              | 100,000 tokens and 50 requests on the first day, then 30,000 tokens and 25 requests a day, with no card required ([free tier page](https://synap402.com/free#:~:text=From%20day%202)).                                                                                                                                                                        |
 | Models            | `qwen3-coder-30b`, served on Linkrra-operated GPUs ([live free-tier status](https://synap402.com/api/account/free-tier)).                                                                                                                                                                                                                                     |
 | Limits            | 10 requests per minute per key and 4,096 output tokens per request, per the live status. Free capacity is also capped across all free accounts each day; when it runs out, the API says so until the 00:00 UTC reset.                                                                                                                                         |
 | Requires          | Google or email sign-in. One allowance applies per account or mailbox and per network address, whichever is reached first.                                                                                                                                                                                                                                    |
 | OpenAI-compatible | Yes, `https://synap402.com/v1` ([API quickstart](https://synap402.com/llms.txt#:~:text=Base%20URL%20for%20OpenAI-compatible%20clients)).                                                                                                                                                                                                                      |
 | Data use          | Prompt and completion text is not retained or used for training. Per-request token counts, model, and timestamp are recorded for billing, with documented exceptions for batch files and independent operators ([privacy policy](https://synap402.com/privacy.html#:~:text=We%20do%20not%20retain%20prompt%20or%20completion%20text%20for%20API%20requests)). |
-| Verified          | 2026-11-29                                                                                                                                                                                                                                                                                                                                                    |
+| Verified          | 2026-12-16                                                                                                                                                                                                                                                                                                                                                    |
 
 ### Z.AI
 
