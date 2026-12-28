@@ -53,6 +53,7 @@ Free offers change often. This list reflects the providers' pages as of **Novemb
 | [Mistral AI](#mistral-ai)                                 | Free mode                                 | No          | Not stated        |
 | [ModelScope](#modelscope)                                 | 2,000 calls a day                         | Not stated  | Yes               |
 | [Nebius](#nebius)                                         | $25 credit                                | Yes         | Yes               |
+| [NexRoute](#nexroute)                                     | $0.30 credit for linking Telegram         | No          | Yes               |
 | [NVIDIA API Catalog](#nvidia-api-catalog)                 | Free access for prototyping               | No          | Yes               |
 | [OpenCode Console](#opencode-console)                     | Free models in the OpenCode client        | Not stated  | Paid models only  |
 | [OpenRouter](#openrouter)                                 | Free model variants                       | Not stated  | Yes               |
@@ -506,6 +507,20 @@ $25 Token Factory credit for members of Nebius's free AI Builder Program.
 | OpenAI-compatible | Yes, `https://api.tokenfactory.nebius.com/v1/` ([switching from OpenAI](https://docs.tokenfactory.nebius.com/switch#switching-from-openai)).                                                                                        |
 | Data use          | By default, inputs and outputs may be stored and used to train smaller speculative-decoding models. Zero Data Retention turns this off ([terms](https://docs.nebius.com/legal/token-factory#5-data-use-and-privacy)).               |
 | Verified          | 2026-11-03                                                                                                                                                                                                                          |
+
+### NexRoute
+
+One-time $0.30 balance credit for linking a Telegram account, with no card.
+
+| Field             | Detail                                                                                                                                                                                                                                                                                           |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Free              | $0.30 credited to the balance once the account links a Telegram account in the dashboard, one credit per Telegram account, with no credit at sign-up ([pricing](https://nexroute.run/#:~:text=$0.30%20will%20land%20in%20your%20balance)). An unused balance does not expire, per the home page. |
+| Models            | 27 models at the time of writing: chat models such as gpt-oss-120b, qwen3.8-27b, and glm-4.7-flash, embeddings such as bge-m3 and embeddinggemma-2, image generation with flux-1-schnell, and speech to text with whisper-large-v3-turbo, per the catalog on the home page.                      |
+| Limits            | 3 requests per second per API key until the first top-up and 30 after it, with no daily or monthly request cap, per the home page.                                                                                                                                                               |
+| Requires          | Account, and a Telegram account to receive the credit. The service may ask for Telegram verification to prevent abuse, and top-ups are in USD or cryptocurrency ([terms](https://nexroute.run/terms#terms-4)).                                                                                   |
+| OpenAI-compatible | Yes, `https://nexroute.run/v1`.                                                                                                                                                                                                                                                                  |
+| Data use          | Request content is not stored and is not used to train models ([data and privacy](https://nexroute.run/docs#docs-7)).                                                                                                                                                                            |
+| Verified          | 2026-12-28                                                                                                                                                                                                                                                                                       |
 
 ### Pollinations
 
