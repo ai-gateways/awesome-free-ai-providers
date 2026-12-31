@@ -4,7 +4,7 @@
 
 What each provider gives away, where the limits are, what you need to sign up, and whether free-tier prompts may be used for training. Every fact links to the provider's own page. Entries are sorted alphabetically within each section.
 
-Added together, the free tiers that publish token caps give at least 58 million tokens a month, and one-time signup grants add about 117 million more. Most other free tiers cap requests rather than tokens, or show their limits only after sign-in, so the real total is higher. The breakdown is under Combining Free Tiers.
+Added together, the free tiers that publish token caps give at least 58 million tokens a month, and one-time signup grants add about 127 million more. Most other free tiers cap requests rather than tokens, or show their limits only after sign-in, so the real total is higher. The breakdown is under Combining Free Tiers.
 
 Free offers change often. This list reflects the providers' pages as of **November 2026**, and each entry shows the date it was last checked. RPM, RPD, TPM, and TPD mean requests or tokens per minute or per day. "Not published" means the provider's public pages do not give the value, often because it appears only after sign-in.
 
@@ -29,6 +29,7 @@ Free offers change often. This list reflects the providers' pages as of **Novemb
 | [Aion Labs](#aion-labs)                                   | Free tier with a daily allowance          | No          | Yes               |
 | [Alibaba Cloud Model Studio](#alibaba-cloud-model-studio) | 1M tokens per model for 90 days           | Not stated  | Yes               |
 | [Amazon Bedrock](#amazon-bedrock)                         | Up to $200 of AWS credit                  | Usually no  | Yes               |
+| [Arka API](#arka-api)                                     | 10M tokens, once                          | No          | Yes               |
 | [AssemblyAI](#assemblyai)                                 | $50 credit                                | No          | Not stated        |
 | [Baichuan](#baichuan)                                     | 10M tokens for 3 months                   | Not stated  | Yes               |
 | [Bytez](#bytez)                                           | $1 of credit every 4 weeks                | Not stated  | Yes               |
@@ -91,7 +92,7 @@ Each free tier has its own limits, and most are small: Groq's free plan allows 1
 | IBM watsonx.ai        | 300,000              | Monthly Lite allowance                             |
 | **Total**             | **About 58,500,000** |                                                    |
 
-One-time grants add about 117.5 million tokens: Inception 100 million, Baichuan 10 million, Alibaba Cloud Model Studio 6 million (1 million on each of six language models), Tencent TokenHub at least 1 million (1 million per language model), and Volcengine Ark 500,000. Not counted are tiers whose limits are not public (Cline, Google Gemini API, Mistral AI, NVIDIA API Catalog, OpenCode Console, Z.AI, and Zhipu BigModel), tiers that cap requests rather than tokens (Cohere, Kilo Code, ModelScope, OpenRouter, OVHcloud AI Endpoints, Requesty, SEA-LION, and SenseNova), dollar credits, and embedding grants.
+One-time grants add about 127.5 million tokens: Inception 100 million, Arka API 10 million, Baichuan 10 million, Alibaba Cloud Model Studio 6 million (1 million on each of six language models), Tencent TokenHub at least 1 million (1 million per language model), and Volcengine Ark 500,000. Not counted are tiers whose limits are not public (Cline, Google Gemini API, Mistral AI, NVIDIA API Catalog, OpenCode Console, Z.AI, and Zhipu BigModel), tiers that cap requests rather than tokens (Cohere, Kilo Code, ModelScope, OpenRouter, OVHcloud AI Endpoints, Requesty, SEA-LION, and SenseNova), dollar credits, and embedding grants.
 
 An AI gateway in front of several providers lets one application use them together through one OpenAI-compatible endpoint and move to another provider when one hits its limit.
 
@@ -436,6 +437,20 @@ One-time free quota for each eligible model in the Singapore region, valid 90 da
 | OpenAI-compatible | Yes, `https://{WorkspaceId}.ap-southeast-1.maas.aliyuncs.com/compatible-mode/v1` ([OpenAI compatibility](https://www.alibabacloud.com/help/en/model-studio/compatibility-of-openai-with-dashscope#base-url)).                                                                                                                                                                                                                                                                                                                                                       |
 | Data use          | Alibaba says it never uses your data for model training ([FAQ](https://www.alibabacloud.com/help/en/model-studio/faq-about-alibaba-cloud-model-studio#product-questions)).                                                                                                                                                                                                                                                                                                                                                                                          |
 | Verified          | 2026-11-03                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
+
+### Arka API
+
+One-time grant of 10 million tokens for BuildItOmi's own Arka model.
+
+| Field             | Detail                                                                                                                                                                                                                                                                                                                         |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Free              | 10,000,000 tokens per account, input plus output, given once and not reset ([limits](https://arka.builditomi.com/limits#:~:text=10%2C000%2C000%20tokens%20per%20account)). Free tokens do not expire ([pricing](https://arka.builditomi.com/billing#:~:text=Your%20balance%20and%20your%20free%20tokens%20do%20not%20expire)). |
+| Models            | Arka 1.3 Max (`arka-1.3-max`), which accepts text, images, and speech.                                                                                                                                                                                                                                                         |
+| Limits            | 262,144 tokens of context, 65,536 output tokens per request, and up to 5 API keys per account, per the limits page.                                                                                                                                                                                                            |
+| Requires          | Account. No card, per the limits page.                                                                                                                                                                                                                                                                                         |
+| OpenAI-compatible | Yes, `https://api.builditomi.com/v1` ([docs](https://arka.builditomi.com/docs#:~:text=keep%20your%20SDK%20and%20change%20the%20base%20URL)).                                                                                                                                                                                   |
+| Data use          | BuildItOmi says it does not train any AI model on your messages ([privacy](https://builditomi.com/legal/privacy#:~:text=We%20do%20not%20train%20any%20AI%20model%20on%20them)).                                                                                                                                                |
+| Verified          | 2026-12-31                                                                                                                                                                                                                                                                                                                     |
 
 ### Cerebras
 
